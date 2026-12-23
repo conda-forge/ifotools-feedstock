@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0a11"
+  version: "1.0a12"
 
 package:
   name: ifotools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/ifotools/ifotools-${{ version }}.tar.gz
-  sha256: 6a9505afbef181b1527bc07c1daca7075956295201ce9f5cbf6a6a5cea9777b1
+  sha256: 612100a2f145342669b7c1eef9cef8879e6c965bb98c7e52e0e67c3511786ae1
 
 build:
   number: 0
